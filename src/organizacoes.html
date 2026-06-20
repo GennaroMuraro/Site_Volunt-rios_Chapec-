@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organizações - Voluntários Chapecó</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@400;500;600&display=swap" 
+    rel="stylesheet">
+    <link href="css/output.css" rel="stylesheet">
+    <link rel="icon" type="image/png" href="img/logo-icon.png">
+</head>
+<body>
+ 
+  <!-- barra de navegação -->
+  <header class="bg-verde sticky top-0 z-50">
+    <div class="flex items-center justify-between px-5 h-16">
+ 
+      <a href="site.html" class="flex items-center gap-3 no-underline">
+        <img src="img/logo-header-escuro.png" alt="Logo Voluntários de Chapecó" class="h-16">
+      </a>
+ 
+      <nav class="hidden tablet:flex gap-4 items-center">
+        <a href="site.html" class="text-white text-sm px-4 py-2 rounded">Home</a>
+        <a href="oportunidades.html" class="text-white text-sm px-4 py-2 rounded">Oportunidades</a>
+        <a href="organizacoes.html" class="bg-yellow-400 text-verde font-semibold text-sm px-4 py-1.5 rounded-lg no-underline">Organizações</a>
+        <a href="sobre.html" class="text-white text-sm px-4 py-2 rounded">Sobre</a>
+      </nav>
+ 
+      <!-- mobile hamburguer -->
+      <input type="checkbox" id="menu-toggle" class="peer hidden">
+      <label for="menu-toggle" class="tablet:hidden flex flex-col justify-between w-7 h-5 cursor-pointer z-50">
+        <span class="h-1 w-full bg-white rounded transition-all"></span>
+        <span class="h-1 w-full bg-white rounded transition-all"></span>
+        <span class="h-1 w-full bg-white rounded transition-all"></span>
+      </label>
+ 
+      <div class="hidden peer-checked:flex flex-col absolute top-16 left-0 w-full bg-verdeC p-4 z-40">
+        <a href="site.html" class="py-2 text-white">Home</a>
+        <a href="oportunidades.html" class="py-2 text-white">Oportunidades</a>
+        <a href="organizacoes.html" class="bg-yellow-400 text-verde font-semibold text-sm px-4 py-1.5 rounded-lg no-underline">Organizações</a>
+        <a href="sobre.html" class="py-2 text-white">Sobre</a>
+      </div>
+ 
+    </div>
+  </header>
+ 
+  <!-- hero -->
+  <section class="bg-verde py-12 px-6 text-center">
+    <p class="text-verde-claro text-xs tracking uppercase mb-3">Conheça quem faz a diferença</p>
+    <h1 class="font-serif font-bold text-3xl tablet:text-4xl text-white mb-3">
+      Organizações Parceiras
+    </h1>
+    <p class="text-verde-suave text-base max-w-xl mx-auto leading-relaxed">
+      Conheça os clubes e instituições que atuam ativamente na região de Chapecó e Tucunduva.
+    </p>
+  </section>
+ 
+  <!-- lista de organizações -->
+  <section class="max-w-4xl mx-auto px-5 py-12 flex flex-col gap-8">
+ 
+    <!-- Card LEO Clube -->
+    <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-stone-200">
+      <div class="h-2 bg-verde-claro"></div>
+      <div class="p-6 tablet:p-8">
+        <div class="flex flex-col tablet:flex-row gap-6 items-start">
+ 
+          <div class="shrink-0">
+            <div class="w-16 h-16 bg-verde-clarinho rounded-full flex items-center justify-center text-3xl">
+              🦁
+            </div>
+          </div>
+ 
+          <div class="flex-1">
+            <div class="flex flex-col tablet:flex-row tablet:items-center justify-between gap-3 mb-3">
+              <div>
+                <span class="inline-block bg-verde-clarinho text-verde-medio text-xs font-semibold tracking-widest uppercase px-2 py-1 rounded mb-2">
+                  Clube de serviço
+                </span>
+                <h2 class="font-serif font-bold text-verde text-2xl">LEO Clube Tucunduva</h2>
+              </div>
+              <a href="https://www.instagram.com/leoclubetucunduva/"
+                 class="inline-block bg-verde text-white font-semibold text-sm px-5 py-2.5 rounded-full no-underline shrink-0">
+                Ver perfil →
+              </a>
+            </div>
+ 
+            <p class="text-gray-500 text-sm leading-relaxed mb-5">
+              O LEO Clube Tucunduva é uma organização juvenil de serviço comunitário vinculada ao Lions Clubs International. 
+              Atua na promoção de campanhas solidárias, arrecadação de fundos e ações de impacto social na cidade de 
+              Tucunduva e região, reunindo jovens engajados com a transformação da comunidade.
+            </p>
+ 
+            <div class="flex flex-wrap gap-4 text-xs text-gray-400 mb-5">
+              <span>📍 Tucunduva, RS</span>
+              <span>🌐 @leoclubetucunduva</span>
+              <span>👥 Clube jovem de serviço</span>
+            </div>
+ 
+            <!-- campanhas ativas -->
+            <div class="pt-5 border-t border-stone-100">
+              <p class="text-xs font-semibold text-verde-medio uppercase tracking-widest mb-3">Campanhas ativas</p>
+              <div class="flex flex-wrap gap-2">
+                <a href="oportunidades.html"
+                   class="inline-block bg-verde-clarinho text-verde-medio text-xs font-medium px-3 py-1.5 rounded-full no-underline">
+                  Chá Leo
+                </a>
+                <a href="oportunidades.html"
+                   class="inline-block bg-verde-clarinho text-verde-medio text-xs font-medium px-3 py-1.5 rounded-full no-underline">
+                  Leo Doce Lar
+                </a>
+              </div>
+            </div>
+ 
+          </div>
+        </div>
+      </div>
+    </div>
+ 
+    <!-- Card Lions Clube -->
+    <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-stone-200">
+      <div class="h-2 bg-yellow-300"></div>
+      <div class="p-6 tablet:p-8">
+        <div class="flex flex-col tablet:flex-row gap-6 items-start">
+ 
+          <div class="shrink-0">
+            <div class="w-16 h-16 rounded-full bg-yellow-50 flex items-center justify-center text-3xl">
+              🦁
+            </div>
+          </div>
+ 
+          <div class="flex-1">
+            <div class="flex flex-col tablet:flex-row tablet:items-center justify-between gap-3 mb-3">
+              <div>
+                <span class="inline-block bg-yellow-50 text-yellow-600 text-xs font-semibold tracking-widest uppercase px-2 py-1 rounded mb-2">
+                  Clube de serviço
+                </span>
+                <h2 class="font-serif font-bold text-verde text-2xl">Lions Clube Tucunduva</h2>
+              </div>
+              <a href="https://www.instagram.com/lionsclubetucunduva/"
+                 class="inline-block bg-verde text-white font-semibold text-sm px-5 py-2.5 rounded-full no-underline shrink-0">
+                Ver perfil →
+              </a>
+            </div>
+ 
+            <p class="text-gray-500 text-sm leading-relaxed mb-5">
+              O Lions Clube Tucunduva é parte da maior organização humanitária do mundo, o Lions Clubs International. 
+              Desenvolve projetos voltados para o combate à fome, lazer para a comunidade e melhoria da qualidade 
+              de vida dos moradores de Tucunduva e arredores, promovendo eventos solidários ao longo do ano.
+            </p>
+ 
+            <div class="flex flex-wrap gap-4 text-xs text-gray-400 mb-5">
+              <span>📍 Tucunduva, RS</span>
+              <span>🌐 @lionsclubetucunduva</span>
+              <span>👥 Clube comunitário internacional</span>
+            </div>
+ 
+            <!-- campanhas ativas -->
+            <div class="pt-5 border-t border-stone-100">
+              <p class="text-xs font-semibold text-yellow-600 uppercase tracking-widest mb-3">Campanhas ativas</p>
+              <div class="flex flex-wrap gap-2">
+                <a href="oportunidades.html"
+                   class="inline-block bg-yellow-50 text-yellow-600 text-xs font-medium px-3 py-1.5 rounded-full no-underline">
+                  Festival do Refrigerante
+                </a>
+                <a href="oportunidades.html"
+                   class="inline-block bg-yellow-50 text-yellow-600 text-xs font-medium px-3 py-1.5 rounded-full no-underline">
+                  Venda de Massa e Galeto
+                </a>
+              </div>
+            </div>
+ 
+          </div>
+        </div>
+      </div>
+    </div>
+ 
+  </section>
+ 
+  <!-- CTA cadastro -->
+  <section class="bg-verde-medio text-white text-center py-14 px-6">
+    <h2 class="font-serif font-bold text-3xl tablet:text-4xl mb-3">Sua organização quer participar?</h2>
+    <p class="text-verde-suave max-w-md mx-auto mb-8 leading-relaxed">
+      Entre em contato para cadastrar sua ONG, clube ou instituição e divulgar suas campanhas para mais voluntários.
+    </p>
+    <a href=""
+       class="inline-block bg-yellow-400 text-black font-bold text-base px-9 py-3.5 rounded-full no-underline">
+      Entrar em contato 
+    </a>
+  </section>
+ 
+  <!-- footer -->
+  <footer class="bg-verde text-verde-suave px-6 pt-10 pb-6">
+    <div class="grid grid-cols-1 tablet:grid-cols-2 desktop:grid-cols-4 gap-8 mb-8">
+ 
+      <div>
+        <p class="font-serif text-white font-bold text-lg">Voluntários de Chapecó</p>
+        <p class="text-sm mt-1">Conectando pessoas a causas locais.</p>
+      </div>
+ 
+      <div>
+        <h4 class="text-white text-xs tracking-widest uppercase mb-3">Contatos</h4>
+        <a class="block text-sm no-underline mb-1">voluntarioschapeco@gmail.com</a>
+        <a href="#" class="block text-sm no-underline">(55) 99703 8877</a>
+      </div>
+ 
+      <div>
+        <h4 class="text-white text-xs tracking-widest uppercase mb-3">Redes Sociais</h4>
+        <a href="https://www.instagram.com/gennaromuraro/" class="block text-sm no-underline mb-1">Instagram</a>
+        <a href="https://www.facebook.com/gennaro.muraro.9" class="block text-sm no-underline">Facebook</a>
+      </div>
+ 
+      <div>
+        <h4 class="text-white text-xs tracking-widest uppercase mb-3">Legal</h4>
+        <a class="block text-sm no-underline mb-1">Direitos reservados: Gennaro Schimidt Muraro</a>
+      </div>
+ 
+    </div>
+    <div class="border-t pt-5 text-center text-xs text-verde-suave">
+      2026 Voluntários de Chapecó — Projeto acadêmico — UFFS — Gennaro Schmidt Muraro
+    </div>
+  </footer>
+ 
+</body>
+</html>

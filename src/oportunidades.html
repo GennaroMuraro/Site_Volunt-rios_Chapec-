@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voluntarios Chapecó</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@400;500;600&display=swap" 
+    rel="stylesheet">
+    <link href="css/output.css" rel="stylesheet">
+    <link rel="icon" type="image/png" href="img/logo-icon.png">
+</head>
+<body>
+  <!-- inclusive vou entrar em contato para ver as campanhas reais-->
+  <!--barra de navegacao -->
+  <header class="bg-verde sticky top-0 z-50">
+    <div class="flex items-center justify-between px-5 h-16">
+
+       <a href="index.html" class="flex items-center gap-3 no-underline">
+        <img src="img/logo-header-escuro.png" alt="Logo Voluntários de Chapecó" class="h-16">
+        </a>
+     <nav class="hidden tablet:flex gap-4 items-center flex justify-center">
+        <a href="site.html" class="text-white text-sm px-4 py-2 rounded">
+             Home
+        </a>
+        <a href="oportunidades.html" class="bg-yellow-400 text-verde font-semibold text-sm px-4 py-1.5 rounded-lg no-underline">
+            Oportunidades
+        </a>
+        <a href="organizacoes.html" class="text-white text-sm px-4 py-2 rounded">
+            Organizações
+        </a>
+        <a href="sobre.html" class="text-white text-sm px-4 py-2 rounded">
+            Sobre
+        </a>
+      </nav>
+        <!--mobile hamburguer -->
+          <input type="checkbox" id="menu-toggle" class="peer hidden">
+        <label for="menu-toggle" class="hamburguer tablet:hidden flex flex-col justify-between w-7 h-5 cursor-pointer z-50">
+          <span class="h-1 w-full bg-white rounded transition-all"></span>
+          <span class="h-1 w-full bg-white rounded transition-all"></span>
+          <span class="h-1 w-full bg-white rounded transition-all"></span>
+        </label>
+
+        <div class="menu-mobile hidden peer-checked:flex flex-col absolute top-16 left-0 w-full bg-verdeC p-4 z-40">
+          <a href="site.html" class="ativo py-2 text-white">Home</a>
+          <a href="oportunidades.html" class="bg-yellow-400 text-verde font-semibold text-sm px-4 py-1.5 rounded-lg no-underline">Oportunidades</a>
+          <a href="organizacoes.html" class="py-2 text-white">Organizações</a>
+          <a href="sobre.html" class="py-2 text-white">Sobre</a>
+        </div>
+    </div>
+  </header>
+  <!-- frase chamativa-->
+   <section class="bg-verde py-12 px-6 text-center">
+    <p class="text-verde-claro text-xs tracking uppercase mb-3">Participe e faça a diferença</p>
+    <h1 class="font-serif font-bold text-3xl tablet:text-4xl text-white mb-3">
+      Oportunidades de Voluntariado
+    </h1>
+    <p class="text-verde-suave text-base max-w-xl mx-auto leading-relaxed">
+      Confira as campanhas ativas em Chapecó e escolha uma causa que combine com você.
+    </p>
+  </section>
+ 
+ 
+  <!--  OPORTUNIDADES -->
+ 
+  <section class="max-w-4xl mx-auto px-5 py-12 flex flex-col gap-8">
+ 
+    <!--Card 1-->
+    <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-stone-200 flex flex-col tablet:flex-row card-hover">
+ 
+      <div class="tablet:w-56 shrink-0 overflow-hidden">
+        <img
+          src="img/chá_Leo.jpeg"
+          alt="Chá Leo"
+          class="w-full h-48 tablet:h-full object-cover"
+        >
+      </div>
+      <div class="p-6 flex flex-col justify-between gap-4 flex-1 min-w-0">
+ 
+    
+        <div>
+          <span class="inline-block bg-verde-bg text-verde-medio text-xs font-semibold tracking-widest uppercase px-2 py-1 rounded mb-3">
+            Arrecadação
+          </span>
+          <h2 class="font-serif font-bold text-verde-escuro text-xl mb-2">
+            Chá Leo
+          </h2>
+          <p class="text-gray-500 text-sm leading-relaxed">
+            A venda de um "Chá da tarde" com calça-virada, docinhos, salgadinhas entre outras coisas com o objetivo de arrecadar fundo para campanhas
+          </p>
+        </div>
+ 
+        <div class="flex flex-col tablet:flex-row items-start tablet:items-center justify-between gap-4">
+          <div class="flex flex-col gap-1 text-xs text-gray-400">
+            <span>🏢 LEO Clube Tcudunduva </span>
+            <span>📍Tucunduva Acisat</span>
+            <span>🕐 Entre AS 2h e 4h</span>
+          </div>
+          <!--link de possivel ong que administra a campanha site ou contato-->
+          <a href="https://www.instagram.com/leoclubetucunduva/"
+             class="btn-hover inline-block bg-verde text-white font-semibold text-sm px-5 py-2.5 rounded-full no-underline">
+            Quero participar
+          </a>
+        </div>
+ 
+      </div>
+    </div>
+ 
+ 
+    <!-- Card 2 -->
+    <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-stone-200 flex flex-col tablet:flex-row card-hover">
+ 
+      <div class="tablet:w-56 shrink-0 overflow-hidden">
+        <img
+          src="img/Leo_Doce_Lar.jpeg"
+          alt="Leo Doce Lar"
+          class="w-full h-48 tablet:h-full object-cover"
+        >
+      </div>
+ 
+      <div class="p-6 flex flex-col justify-between gap-4 flex-1 min-w-0">
+        <div>
+          <span class="inline-block bg-yellow-50 text-yellow-600 text-xs font-semibold tracking-widest uppercase px-2 py-1 rounded mb-3">
+            Ajuda direta
+          </span>
+          <h2 class="font-serif font-bold text-verde-escuro text-xl mb-2">
+            Leo Doce Lar
+          </h2>
+          <p class="text-gray-500 text-sm leading-relaxed">
+            A campanha "Leo Doce Lar" tem como objetivo arrecadar matimento fundos e qualquer ajuda para reformar uma casa carente na nossa comunidade
+          </p>
+        </div>
+        <div class="flex flex-col tablet:flex-row items-start tablet:items-center justify-between gap-4">
+          <div class="flex flex-col gap-1 text-xs text-gray-400">
+            <span>🏢 Leo Clube Tucunduva</span>
+            <span>📍 Tucunduva Acisat</span>
+            <span>🕐 Conversa com nossos perfis</span>
+          </div>
+          <!--link de possivel ong que administra a campanha site ou contato-->
+          <a href="https://www.instagram.com/leoclubetucunduva/"
+             class="btn-hover inline-block bg-verde text-white font-semibold text-sm px-5 py-2.5 rounded-full no-underline ">
+            Quero participar
+          </a>
+        </div>
+      </div>
+    </div>
+ 
+ 
+    <!-- Card 3 -->
+    <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-stone-200 flex flex-col tablet:flex-row card-hover">
+ 
+      <div class="tablet:w-56 shrink-0 overflow-hidden">
+        <img
+          src="img/Festival_Refrigerante.jpeg"
+          alt="Galeto e massa "
+          class="w-full h-48 tablet:h-full object-cover"
+        >
+      </div>
+ 
+      <div class="p-6 flex flex-col justify-between gap-4 flex-1 min-w-0">
+        <div>
+          <span class="inline-block bg-green-50 text-green-600 text-xs font-semibold tracking-widest uppercase px-2 py-1 rounded mb-3">
+            Entretenimento
+          </span>
+          <h2 class="font-serif font-bold text-verde-escuro text-xl mb-2">
+            Festival do refrigerante 
+          </h2>
+          <p class="text-gray-500 text-sm leading-relaxed">
+            Uma tarde com brinquedos infláveis, refrigerante, cachorro-quente, para as crianças se divertirem
+          </p>
+        </div>
+        <div class="flex flex-col tablet:flex-row items-start tablet:items-center justify-between gap-4">
+          <div class="flex flex-col gap-1 text-xs text-gray-400">
+            <span>🏢 Lions Clube Tucunduva</span>
+            <span>📍 Praça da republica</span>
+            <span>🕐 Na tarde de domingo </span>
+          </div>
+          <!--link de possivel ong que administra a campanha site ou contato-->
+          <a href="https://www.instagram.com/lionsclubetucunduva/"
+             class="btn-hover inline-block bg-verde text-white font-semibold text-sm px-5 py-2.5 rounded-full no-underline ">
+            Quero participar
+          </a>
+        </div>
+      </div>
+    </div>
+ 
+ 
+    <!-- Card 4 -->
+    <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-stone-200 flex flex-col tablet:flex-row card-hover">
+ 
+      <div class="tablet:w-56 shrink-0 overflow-hidden">
+        <img
+          src="img/Galeto_massa.jpeg"
+          alt="Galeto e massa"
+          class="w-full h-48 tablet:h-full object-cover"
+        >
+      </div>
+ 
+      <div class="p-6 flex flex-col justify-between gap-4 flex-1 min-w-0">
+        <div>
+          <span class="inline-block bg-red-50 text-red-500 text-xs font-semibold tracking-widest uppercase px-2 py-1 rounded mb-3">
+            Arrecadação 
+          </span>
+          <h2 class="font-serif font-bold text-verde-escuro text-xl mb-2">
+            Venda de massa e galeto
+          </h2>
+          <p class="text-gray-500 text-sm leading-relaxed">
+             Venda de massa e galeto Solidário em prol das campanhas da fome,Cada ficha adquirida, 
+             cada ajuda recebida e cada gesto de carinho fizeram a diferença nessa ação tão importante.
+            
+          </p>
+        </div>
+        <div class="flex flex-col tablet:flex-row items-start tablet:items-center justify-between gap-4">
+          <div class="flex flex-col gap-1 text-xs text-gray-400">
+            <span>🏢 Lions Clube Tucunduva</span>
+            <span>📍Salão Paroquial</span>
+            <span>🕐 No sábado retirada entre as 11h e 13h </span>
+          </div>
+          <!--link de possivel ong que administra a campanha site ou contato-->
+          <a href="https://www.instagram.com/p/DYdA5H-gfZ3/?img_index=1"
+             class="btn-hover inline-block bg-verde text-white font-semibold text-sm px-5 py-2.5 rounded-full no-underline">
+            Quero participar
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+    
+  <!-- footer -->
+  <footer class="bg-verde text-verde-suave px-6 pt-10 pb-6">
+    <div class="grid grid-cols-1 tablet:grid-cols-2 desktop:grid-cols-4 gap-8 mb-8">
+ 
+      <div>
+        <p class="font-serif text-white font-bold text-lg">Voluntários de Chapecó</p>
+        <p class="text-sm mt-1">Conectando pessoas a causas locais.</p>
+      </div>
+ 
+      <div>
+        <h4 class="text-white text-xs tracking-widest uppercase mb-3">Contatos</h4>
+        <a class="block text-sm no-underline mb-1">voluntarioschapeco@gmail.com</a>
+        <a href="#" class="block text-sm no-underline">(55) 99703 8877</a>
+      </div>
+ 
+      <div>
+        <h4 class="text-white text-xs tracking-widest uppercase mb-3">Redes Sociais</h4>
+        <a href="https://www.instagram.com/gennaromuraro/" class="block text-sm no-underline mb-1">Instagram</a>
+        <a href="https://www.facebook.com/gennaro.muraro.9" class="block text-sm no-underline">Facebook</a>
+      </div>
+ 
+      <div>
+        <h4 class="text-white text-xs tracking-widest uppercase mb-3">Legal</h4>
+        <a class="block text-sm no-underline mb-1">Direitos reservados: Gennaro Schimidt Muraro</a>
+      </div>
+ 
+    </div>
+    <div class="border-t pt-5 text-center text-xs text-verde-suave">
+      2026 Voluntários de Chapecó — Projeto acadêmico — UFFS — Gennaro Schmidt Muraro
+    </div>
+  </footer>
+ 
+</body>
+</html>
+ 

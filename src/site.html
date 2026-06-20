@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voluntarios Chapecó</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@400;500;600&display=swap" 
+    rel="stylesheet">
+    <link href="css/output.css" rel="stylesheet">
+    <link rel="icon" type="image/png" href="img/logo-icon.png">
+</head>
+<body>
+  <!--barra de navegacao -->
+  <header class="bg-verde sticky top-0 z-50">
+    <div class="flex items-center justify-between px-5 h-16">
+
+    <a href="site.html" class="flex items-center gap-3 no-underline">
+
+      <img src="img/logo-header-escuro.png" alt="Logo Voluntários de Chapecó" class="h-16">
+     <nav class="hidden tablet:flex gap-4 items-center flex justify-center">
+        <a href="site.html" class="bg-yellow-400 text-verde font-semibold text-sm px-4 py-1.5 rounded-lg no-underline">Home</a>
+        <a href="oportunidades.html" class="text-white text-sm px-4 py-2 rounded">Oportunidades</a>
+        <a href="organizacoes.html" class="text-white text-sm px-4 py-2 rounded">Organizações</a>
+        <a href="sobre.html" class="text-white text-sm px-4 py-2 rounded">Sobre</a>
+      </nav>
+        <!--mobile hamburguer -->
+          <input type="checkbox" id="menu-toggle" class="peer hidden">
+        <label for="menu-toggle" class="hamburguer tablet:hidden flex flex-col justify-between w-7 h-5 cursor-pointer z-50">
+          <span class="h-1 w-full bg-white rounded transition-all"></span>
+          <span class="h-1 w-full bg-white rounded transition-all"></span>
+          <span class="h-1 w-full bg-white rounded transition-all"></span>
+        </label>
+
+        <div class="menu-mobile hidden peer-checked:flex flex-col absolute top-16 left-0 w-full bg-verdeC p-4 z-40">
+          <a href="site.html" class="bg-yellow-400 text-verde font-semibold text-sm px-4 py-1.5 rounded-lg no-underline">Home</a>
+          <a href="oportunidades.html" class="py-2 text-white">Oportunidades</a>
+          <a href="organizacoes.html" class="py-2 text-white">Organizações</a>
+          <a href="sobre.html" class="py-2 text-white">Sobre</a>
+      
+        </div>
+    </a>
+    </div>
+  </header>
+
+<!--escrita principal chamativa-->
+ <section class="bg-verde text-white relative overflow-hidden py-16 tablet:py-24 px-6 text-center">
+     
+    <p class="text-verde-claro text-s tracking uppercase mb-4">
+      Chapecó que transforma
+    </p>
+ 
+    <h1 class="font-serif font-bold text-5xl leading-tight max-w-2xl mx-auto mb-5">
+      Conectando <em class="text-yellow-400 not-italic">pessoas</em> a quem precisa de ajuda
+    </h1>
+ 
+    <p class="text-verde-suave text-base text-lg max-w-xl mx-auto mb-10 leading-relaxed">
+      Encontre organizações locais, descubra oportunidades de voluntariado
+      e faça parte da mudança na sua cidade
+    </p>
+        <!--botao quero ajudar-->
+    <a href="oportunidades.html"
+       class=" inline-block bg-yellow-400 text-verde font-bold text-base px-9 py-3.5 rounded-full no-underline">
+      Quero ajudar →
+    </a>
+  </section>
+    <!--DESTAQUES(cardizinhos)-->
+  <section class="max-w-5xl mx-auto px-5 py-12 tablet:py-16">
+    <h2 class="font-serif font-bold text-2xl tablet:text-3xl mb-1">Destaques</h2>
+    <p class="text-gray-500 text-sm mb-8">Organizações que precisam da sua ajuda agora</p>
+
+    <div class="grid grid-cols-1 tablet:grid-cols-3 gap-5">
+ 
+      <!--Card 1 -->
+      <div class=" bg-white rounded-xl overflow-hidden ">
+        <div class="h-2 bg-verde-claro"></div>
+        <div class="p-6">
+          <span class="inline-block bg-verde-bg text-xs font-semibold tracking-widest px-2 py-1 rounded mb-3">
+            Assistência social
+          </span>
+          <h3 class="font-serif font-bold text-lg mb-2">Associação Mesa Para Todos</h3>
+          <p class="text-gray-500 text-sm leading-relaxed mb-5">
+            A Mesa Para Todos é uma ONG dedicada a ajudar pessoas em situação de vulnerabilidade social por meio de projetos sociais. 
+            Fundada por indivíduos que experimentaram dificuldades semelhantes no passado
+            
+          </p>
+          <a href="https://euvoluntario.sesisenai.org.br/detalhes-instituicao/associacao-mesa-para-todos-196" class="font-semibold text-sm no-underline ">
+            Saiba mais →
+          </a>
+        </div>
+      </div>
+ 
+      <!-- Card 2 -->
+      <div class="bg-white rounded-xl overflow-hidden">
+        <div class="h-2 bg-yellow-400"></div>
+        <div class="p-6">
+          <span class="inline-block text-xs font-semibold tracking-widest px-2 py-1 rounded mb-3">
+            Ajuda animal
+          </span>
+          <h3 class="font-serif font-bold text-lg mb-2">CÃO CIDADÃO CHAPECÓ</h3>
+          <p class="text-gray-500 text-sm leading-relaxed mb-5">
+            o Cão Cidadão é uma ONG que se dedica a ajudar animais abandonados e em situacao de risco, oferecendo cuidados, abrigo e buscando lares para eles.
+          </p>
+          <a href="https://www.instagram.com/ongcaocidadao/" class="font-semibold text-sm no-underline">
+            Saiba mais →
+          </a>
+        </div>
+      </div>
+ 
+      <!-- Card 3 -->
+      <div class="bg-white rounded-xl overflow-hidden">
+        <div class="h-2 bg-green-800"></div>
+        <div class="p-6">
+          <span class="inline-block text-xs font-semibold tracking-widest px-2 py-1 rounded mb-3">
+            Meio ambiente
+          </span>
+          <h3 class="font-serif font-bold text-lg mb-2">Verde Vida</h3>
+          <p class="text-gray-500 text-sm leading-relaxed mb-5">
+            Contribuir decisivamente na melhoria da qualidade de vida da comunidade, pelo desenvolvimento de programas e atividades 
+            ambientais, educacionais e sociais
+          </p>
+          <a href="https://www.verdevida.org.br/" class="font-semibold text-sm no-underline">
+            Saiba mais →
+          </a>
+        </div>
+      </div>
+ 
+    </div>
+  </section>
+    <!--oportunidade e a frase-->
+
+  <section class="bg-verde-medio text-white text-center py-14 px-6">
+    <h2 class="font-serif font-bold text-3xl tablet:text-4xl mb-3">Pronto para fazer a diferença?</h2>
+    <p class="text-verde-suave max-w-md mx-auto mb-8 leading-relaxed">
+      Veja todas as oportunidades disponíveis e escolha uma causa que combine com você.
+    </p>
+    <a href="oportunidades.html"
+       class="inline-block bg-yellow-400 text-black font-bold text-base px-9 py-3.5 rounded-full no-underline ">
+      Ver oportunidades
+    </a>
+  </section>
+  <!--parte final-->
+  <footer class="bg-verde text-verde-suave px-6 pt-10 pb-6">
+ 
+     <!-- aumento coluna -->
+    <div class="grid grid-cols-1 tablet:grid-cols-2 desktop:grid-cols-4 gap-8 mb-8">
+ 
+      <div>
+        <p class="font-serif text-white font-bold text-lg">Voluntários de Chapecó</p>
+        <p class="text-sm mt-1">Conectando pessoas a causas locais.</p>
+      </div>
+ 
+      <div>
+        <h4 class="text-white text-xs tracking-widest uppercase mb-3">Contatos</h4>
+        <a class="block text-sm  no-underline mb-1">voluntarioschapeco@gmail.com</a>
+        <a class="block text-sm  no-underline">(55) 99703 8877</a>
+      </div>
+ 
+      <div>
+        <h4 class="text-white text-xs tracking-widest uppercase mb-3">Redes Sociais</h4>
+        <a href="https://www.instagram.com/gennaromuraro/ " class="block text-sm  no-underline mb-1">Instagram</a>
+        <a href="https://www.facebook.com/gennaro.muraro.9" class="block text-sm no-underline">Facebook</a>
+      </div>
+ 
+      <div>
+        <h4 class="text-white text-xs tracking-widest uppercase mb-3 max-w">Legal</h4>
+        <a class="block text-sm no-underline mb-1">Direitos reservados:Gennaro Schimidt Muraro</a>
+      
+      </div>
+    </div>
+ 
+    <div class="border-t pt-5 text-center text-xs text-verde-suave">
+       2026 Voluntários de Chapecó  - Projeto acadêmico - UFFS  -Gennaro Schmidt Muraro
+    </div>
+  </footer>
+</body>
+</html>

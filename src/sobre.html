@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre - Voluntários Chapecó</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@400;500;600&display=swap" 
+    rel="stylesheet">
+    <link href="css/output.css" rel="stylesheet">
+    <link rel="icon" type="image/png" href="img/logo-icon.png">
+</head>
+<body>
+ 
+  <!-- barra de navegação -->
+  <header class="bg-verde sticky top-0 z-50">
+    <div class="flex items-center justify-between px-5 h-16">
+ 
+      <a href="site.html" class="flex items-center gap-3 no-underline">
+        <img src="img/logo-header-escuro.png" alt="Logo Voluntários de Chapecó" class="h-16">
+      </a>
+ 
+      <nav class="hidden tablet:flex gap-4 items-center">
+        <a href="site.html" class="text-white text-sm px-4 py-2 rounded">Home</a>
+        <a href="oportunidades.html" class="text-white text-sm px-4 py-2 rounded">Oportunidades</a>
+        <a href="organizacoes.html" class="text-white text-sm px-4 py-2 rounded">Organizações</a>
+        <a href="sobre.html" class="bg-yellow-400 text-verde font-semibold text-sm px-4 py-1.5 rounded-lg no-underline">Sobre</a>
+      </nav>
+ 
+      <!-- mobile hamburguer -->
+      <input type="checkbox" id="menu-toggle" class="peer hidden">
+      <label for="menu-toggle" class="tablet:hidden flex flex-col justify-between w-7 h-5 cursor-pointer z-50">
+        <span class="h-1 w-full bg-white rounded transition-all"></span>
+        <span class="h-1 w-full bg-white rounded transition-all"></span>
+        <span class="h-1 w-full bg-white rounded transition-all"></span>
+      </label>
+ 
+      <div class="hidden peer-checked:flex flex-col absolute top-16 left-0 w-full bg-verdeC p-4 z-40">
+        <a href="site.html" class="py-2 text-white">Home</a>
+        <a href="oportunidades.html" class="py-2 text-white">Oportunidades</a>
+        <a href="organizacoes.html" class="py-2 text-white">Organizações</a>
+        <a href="sobre.html" class="bg-yellow-400 text-verde font-semibold text-sm px-4 py-1.5 rounded-lg no-underline">Sobre</a>
+      </div>
+ 
+    </div> 
+  </header>
+ 
+  <!-- hero -->
+  <section class="bg-verde py-12 px-6 text-center">
+    <p class="text-verde-claro text-xs tracking uppercase mb-3">Conheça o projeto</p>
+    <h1 class="font-serif font-bold text-3xl tablet:text-4xl text-white mb-3">
+      Sobre o Voluntários de Chapecó
+    </h1>
+    <p class="text-verde-suave text-base max-w-xl mx-auto leading-relaxed">
+      Uma plataforma acadêmica criada para aproximar pessoas de causas que transformam a comunidade.
+    </p>
+  </section>
+ 
+  <!-- Por que o projeto existe -->
+  <section class="max-w-3xl mx-auto px-6 py-14">
+    <div class="text-center mb-10">
+      <span class="inline-block bg-verdefundo text-verde-medio text-xs font-semibold tracking-widest uppercase px-3 py-1 rounded mb-4">
+        Nossa missão
+      </span>
+      <h2 class="font-serif font-bold text-3xl text-verde mb-4">Por que esse projeto existe?</h2>
+      <p class="text-gray-500 leading-relaxed text-sm max-w-2xl mx-auto">
+        O <strong>Voluntários de Chapecó</strong> nasceu como projeto acadêmico com um objetivo claro: 
+        facilitar o encontro entre quem quer ajudar e quem precisa de ajuda. Muitas pessoas têm boa vontade 
+        mas não sabem por onde começar. Muitas organizações fazem um trabalho incrível mas têm dificuldade 
+        em alcançar novos voluntários. Esse site existe para fechar essa lacuna.
+      </p>
+    </div>
+ 
+    <!-- Três valores -->
+    <div class="grid grid-cols-1 tablet:grid-cols-3 gap-6 mt-10">
+ 
+      <div class="bg-white rounded-2xl p-6 text-center shadow-sm border border-stone-200">
+        <div class="text-4xl mb-3">🤝</div>
+        <h3 class="font-serif font-bold text-verde text-lg mb-2">Conexão</h3>
+        <p class="text-gray-500 text-sm leading-relaxed">
+          Conectamos voluntários às organizações certas, de forma simples e direta.
+        </p>
+      </div>
+ 
+      <div class="bg-white rounded-2xl p-6 text-center shadow-sm border border-stone-200">
+        <div class="text-4xl mb-3">🌱</div>
+        <h3 class="font-serif font-bold text-verde text-lg mb-2">Impacto local</h3>
+        <p class="text-gray-500 text-sm leading-relaxed">
+          Focados em Chapecó e região, valorizando iniciativas que transformam a cidade.
+        </p>
+      </div>
+ 
+      <div class="bg-white rounded-2xl p-6 text-center shadow-sm border border-stone-200">
+        <div class="text-4xl mb-3">✨</div>
+        <h3 class="font-serif font-bold text-verde text-lg mb-2">Transparência</h3>
+        <p class="text-gray-500 text-sm leading-relaxed">
+          Informações claras sobre cada campanha para que você saiba exatamente como ajudar.
+        </p>
+      </div>
+ 
+    </div>
+  </section>
+ 
+  <!-- ODS -->
+  <section class=" px-6 py-14">
+    <div class="max-w-3xl mx-auto">
+ 
+      <div class="text-center mb-10">
+        <span class="inline-block bg-verde text-verde-claro text-xs font-semibold tracking-widest uppercase px-3 py-1 rounded mb-4">
+          ONU
+        </span>
+        <h2 class="font-serif font-bold text-3xl text-verde mb-4">
+          Objetivos de Desenvolvimento Sustentável
+        </h2>
+        <p class="text-gray-600 text-sm leading-relaxed max-w-2xl mx-auto">
+          Este projeto está alinhado com os ODS da ONU, promovendo ações que contribuem para uma 
+          sociedade mais justa, solidária e sustentável em Chapecó e região.
+        </p>
+      </div>
+ 
+      <div class="grid grid-cols-1 tablet:grid-cols-3 gap-5">
+ 
+        <div class="bg-white rounded-2xl p-5 shadow-sm border border-stone-200 flex gap-4 items-start">
+          <div class="text-3xl">🏘️</div>
+          <div>
+            <p class="font-bold text-verde text-sm mb-1">ODS 11</p>
+            <p class="text-gray-500 text-xs leading-relaxed">Cidades e comunidades sustentáveis</p>
+          </div>
+        </div>
+ 
+        <div class="bg-white rounded-2xl p-5 shadow-sm border border-stone-200 flex gap-4 items-start">
+          <div class="text-3xl">🤲</div>
+          <div>
+            <p class="font-bold text-verde text-sm mb-1">ODS 17</p>
+            <p class="text-gray-500 text-xs leading-relaxed">Parcerias e meios de implementação</p>
+          </div>
+        </div>
+ 
+        <div class="bg-white rounded-2xl p-5 shadow-sm border border-stone-200 flex gap-4 items-start">
+          <div class="text-3xl">⚖️</div>
+          <div>
+            <p class="font-bold text-verde text-sm mb-1">ODS 10</p>
+            <p class="text-gray-500 text-xs leading-relaxed">Redução das desigualdades</p>
+          </div>
+        </div>
+ 
+      </div>
+    </div>
+  </section>
+ 
+  <!-- Como funciona -->
+  <section class="max-w-3xl mx-auto px-6 py-14">
+    <div class="text-center mb-10">
+      <span class="inline-block bg-verdefundo text-verde-medio text-xs font-semibold tracking-widest uppercase px-3 py-1 rounded mb-4">
+        Passo a passo
+      </span>
+      <h2 class="font-serif font-bold text-3xl text-verde mb-2">Como funciona?</h2>
+      <p class="text-gray-500 text-sm">Participar é simples e rápido</p>
+    </div>
+ 
+    <div class="flex flex-col gap-8">
+ 
+      <div class="flex gap-5 items-start">
+        <div class="w-10 h-10 rounded-full bg-verde text-white font-bold flex items-center justify-center shrink-0 text-lg">
+          1
+        </div>
+        <div>
+          <h3 class="font-serif font-bold text-verde text-lg mb-1">Explore as oportunidades</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">
+            Acesse a página de Oportunidades e veja todas as campanhas ativas em Chapecó e região.
+          </p>
+        </div>
+      </div>
+ 
+      <div class="flex gap-5 items-start">
+        <div class="w-10 h-10 rounded-full bg-verde text-white font-bold flex items-center justify-center shrink-0 text-lg">
+          2
+        </div>
+        <div>
+          <h3 class="font-serif font-bold text-verde text-lg mb-1">Escolha uma causa</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">
+            Encontre uma campanha que combine com seus valores, disponibilidade e habilidades.
+          </p>
+        </div>
+      </div>
+ 
+      <div class="flex gap-5 items-start">
+        <div class="w-10 h-10 rounded-full bg-verde text-white font-bold flex items-center justify-center shrink-0 text-lg">
+          3
+        </div>
+        <div>
+          <h3 class="font-serif font-bold text-verde text-lg mb-1">Entre em contato e participe</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">
+            Clique em "Quero participar" para acessar o contato da organização e confirmar sua participação.
+          </p>
+        </div>
+      </div>
+ 
+    </div>
+  </section>
+ 
+  <!-- Criador -->
+  <section class="bg-verde text-white py-14 px-6 text-center">
+    <div class="max-w-xl mx-auto">
+      <p class="text-verde-claro text-xs tracking uppercase mb-3">Projeto acadêmico · UFFS</p>
+      <h2 class="font-serif font-bold text-3xl mb-4">Criado por</h2>
+      <p class="text-verde-suave text-sm leading-relaxed mb-8">
+        <strong class="text-white">Gennaro Schmidt Muraro</strong> — estudante da UFFS (Universidade Federal da 
+        Fronteira Sul), Chapecó. Este site foi desenvolvido como projeto acadêmico, com o objetivo de aplicar 
+        conhecimentos de desenvolvimento web a uma causa real e relevante para a comunidade local.
+      </p>
+      </div>
+  </section>
+ 
+  <!-- footer -->
+  <footer class="bg-verde text-verde-suave px-6 pt-10 pb-6">
+    <div class="grid grid-cols-1 tablet:grid-cols-2 desktop:grid-cols-4 gap-8 mb-8">
+ 
+      <div>
+        <p class="font-serif text-white font-bold text-lg">Voluntários de Chapecó</p>
+        <p class="text-sm mt-1">Conectando pessoas a causas locais.</p>
+      </div>
+ 
+      <div>
+        <h4 class="text-white text-xs tracking-widest uppercase mb-3">Contatos</h4>
+        <a class="block text-sm no-underline mb-1">voluntarioschapeco@gmail.com</a>
+        <a href="#" class="block text-sm no-underline">(55) 99703 8877</a>
+      </div>
+ 
+      <div>
+        <h4 class="text-white text-xs tracking-widest uppercase mb-3">Redes Sociais</h4>
+        <a href="https://www.instagram.com/gennaromuraro/" class="block text-sm no-underline mb-1">Instagram</a>
+        <a href="https://www.facebook.com/gennaro.muraro.9" class="block text-sm no-underline">Facebook</a>
+      </div>
+ 
+      <div>
+        <h4 class="text-white text-xs tracking-widest uppercase mb-3">Legal</h4>
+        <a class="block text-sm no-underline mb-1">Direitos reservados: Gennaro Schimidt Muraro</a>
+      </div>
+ 
+    </div>
+    <div class="border-t pt-5 text-center text-xs text-verde-suave">
+      2026 Voluntários de Chapecó — Projeto acadêmico — UFFS — Gennaro Schmidt Muraro
+    </div>
+  </footer>
+ 
+</body>
+</html>
